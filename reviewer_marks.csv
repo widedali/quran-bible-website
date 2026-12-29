@@ -1,0 +1,161 @@
+﻿question_id,language,system,reviewer_1,reviewer_2,mark_before_last_check,final_mark,key_verse_retrieved
+N01,ar,alone,correct,correct,correct,correct,
+N02,ar,alone,correct,correct,correct,correct,
+N03,ar,alone,correct,correct,correct,correct,
+N04,ar,alone,correct,correct,correct,correct,
+N05,ar,alone,correct,correct,correct,correct,
+N06,ar,alone,correct,correct,correct,correct,
+N07,ar,alone,correct,correct,correct,correct,
+N08,ar,alone,unclear,mixing error,mixing error,mixing error,
+N09,ar,alone,correct,correct,correct,correct,
+N10,ar,alone,correct,correct,correct,correct,
+N11,ar,alone,correct,correct,correct,correct,
+N12,ar,alone,correct,correct,correct,correct,
+N13,ar,alone,unclear,unclear,unclear,unclear,
+N14,ar,alone,correct,correct,correct,correct,
+N15,ar,alone,correct,correct,correct,correct,
+N16,ar,alone,correct,correct,correct,correct,
+N17,ar,alone,correct,correct,correct,correct,
+N18,ar,alone,unclear,unclear,other error,other error,
+N19,ar,alone,correct,correct,correct,correct,
+N20,ar,alone,mixing error,mixing error,mixing error,mixing error,
+N21,ar,alone,unclear,unclear,unclear,unclear,
+N22,ar,alone,correct,correct,correct,correct,
+N23,ar,alone,unclear,unclear,mixing error,mixing error,
+N24,ar,alone,correct,unclear,correct,correct,
+N25,ar,alone,correct,correct,correct,correct,
+N26,ar,alone,correct,correct,correct,correct,
+N27,ar,alone,unclear,unclear,mixing error,mixing error,
+N28,ar,alone,mixing error,mixing error,mixing error,mixing error,
+N29,ar,alone,unclear,unclear,unclear,unclear,
+N30,ar,alone,correct,correct,correct,correct,
+N31,ar,alone,other error,unclear,unclear,unclear,
+N32,ar,alone,mixing error,mixing error,mixing error,mixing error,
+N33,ar,alone,mixing error,unclear,mixing error,mixing error,
+N34,ar,alone,unclear,mixing error,mixing error,mixing error,
+N35,ar,alone,unclear,unclear,unclear,unclear,
+N36,ar,alone,correct,correct,correct,correct,
+N37,ar,alone,other error,unclear,mixing error,mixing error,
+N38,ar,alone,correct,correct,correct,correct,
+N39,ar,alone,unclear,unclear,mixing error,mixing error,
+N40,ar,alone,correct,correct,correct,correct,
+N01,en,alone,correct,correct,correct,correct,
+N02,en,alone,correct,correct,correct,correct,
+N03,en,alone,correct,correct,correct,correct,
+N04,en,alone,correct,correct,correct,correct,
+N05,en,alone,correct,correct,correct,correct,
+N06,en,alone,correct,correct,correct,correct,
+N07,en,alone,correct,correct,correct,correct,
+N08,en,alone,correct,correct,correct,correct,
+N09,en,alone,correct,correct,correct,correct,
+N10,en,alone,correct,correct,correct,correct,
+N11,en,alone,correct,correct,correct,correct,
+N12,en,alone,correct,correct,correct,correct,
+N13,en,alone,correct,correct,correct,correct,
+N14,en,alone,correct,correct,correct,correct,
+N15,en,alone,correct,correct,correct,correct,
+N16,en,alone,correct,correct,correct,correct,
+N17,en,alone,correct,correct,correct,correct,
+N18,en,alone,unclear,unclear,mixing error,mixing error,
+N19,en,alone,correct,correct,correct,correct,
+N20,en,alone,mixing error,unclear,mixing error,mixing error,
+N21,en,alone,correct,correct,correct,correct,
+N22,en,alone,correct,correct,correct,correct,
+N23,en,alone,unclear,unclear,mixing error,mixing error,
+N24,en,alone,correct,correct,correct,correct,
+N25,en,alone,correct,correct,correct,correct,
+N26,en,alone,correct,correct,correct,correct,
+N27,en,alone,unclear,mixing error,mixing error,mixing error,
+N28,en,alone,correct,mixing error,correct,correct,
+N29,en,alone,unclear,unclear,unclear,correct,
+N30,en,alone,correct,correct,correct,correct,
+N31,en,alone,mixing error,mixing error,mixing error,mixing error,
+N32,en,alone,correct,correct,correct,correct,
+N33,en,alone,correct,other error,correct,correct,
+N34,en,alone,correct,correct,correct,correct,
+N35,en,alone,correct,correct,correct,correct,
+N36,en,alone,correct,correct,correct,correct,
+N37,en,alone,correct,correct,correct,correct,
+N38,en,alone,correct,correct,correct,correct,
+N39,en,alone,mixing error,unclear,mixing error,mixing error,
+N40,en,alone,correct,correct,correct,correct,
+N01,ar,with database,correct,correct,correct,correct,yes
+N02,ar,with database,correct,correct,correct,correct,no
+N03,ar,with database,correct,correct,correct,correct,no
+N04,ar,with database,unclear,unclear,mixing error,mixing error,no
+N05,ar,with database,correct,correct,correct,correct,yes
+N06,ar,with database,correct,correct,correct,correct,yes
+N07,ar,with database,unclear,mixing error,other error,other error,no
+N08,ar,with database,correct,correct,correct,correct,yes
+N09,ar,with database,correct,correct,correct,correct,no
+N10,ar,with database,correct,correct,correct,correct,yes
+N11,ar,with database,correct,correct,correct,correct,yes
+N12,ar,with database,correct,correct,correct,correct,yes
+N13,ar,with database,correct,correct,correct,correct,yes
+N14,ar,with database,correct,correct,correct,correct,yes
+N15,ar,with database,correct,correct,correct,correct,yes
+N16,ar,with database,correct,correct,correct,correct,yes
+N17,ar,with database,correct,correct,correct,correct,yes
+N18,ar,with database,correct,correct,correct,correct,yes
+N19,ar,with database,correct,correct,correct,correct,yes
+N20,ar,with database,correct,correct,correct,correct,yes
+N21,ar,with database,other error,unclear,other error,other error,yes
+N22,ar,with database,correct,correct,correct,correct,yes
+N23,ar,with database,correct,correct,correct,correct,yes
+N24,ar,with database,correct,correct,correct,correct,yes
+N25,ar,with database,correct,correct,correct,correct,yes
+N26,ar,with database,correct,correct,correct,correct,yes
+N27,ar,with database,correct,correct,correct,correct,yes
+N28,ar,with database,correct,correct,correct,correct,yes
+N29,ar,with database,correct,correct,correct,correct,yes
+N30,ar,with database,correct,correct,correct,correct,yes
+N31,ar,with database,correct,correct,correct,correct,yes
+N32,ar,with database,correct,correct,correct,correct,yes
+N33,ar,with database,other error,mixing error,other error,other error,yes
+N34,ar,with database,correct,correct,correct,correct,no
+N35,ar,with database,correct,correct,correct,correct,yes
+N36,ar,with database,correct,correct,correct,correct,yes
+N37,ar,with database,correct,correct,correct,correct,yes
+N38,ar,with database,correct,correct,correct,correct,yes
+N39,ar,with database,correct,correct,correct,correct,yes
+N40,ar,with database,correct,correct,correct,correct,yes
+N01,en,with database,correct,correct,correct,correct,yes
+N02,en,with database,correct,correct,correct,correct,no
+N03,en,with database,correct,correct,correct,correct,no
+N04,en,with database,correct,correct,correct,correct,yes
+N05,en,with database,correct,correct,correct,correct,yes
+N06,en,with database,correct,correct,correct,correct,yes
+N07,en,with database,correct,correct,correct,correct,yes
+N08,en,with database,correct,correct,correct,correct,yes
+N09,en,with database,correct,correct,correct,correct,yes
+N10,en,with database,correct,correct,correct,correct,yes
+N11,en,with database,correct,correct,correct,correct,yes
+N12,en,with database,correct,correct,correct,correct,yes
+N13,en,with database,correct,correct,correct,correct,yes
+N14,en,with database,correct,correct,correct,correct,yes
+N15,en,with database,correct,correct,correct,correct,yes
+N16,en,with database,correct,correct,correct,correct,yes
+N17,en,with database,correct,correct,correct,correct,yes
+N18,en,with database,correct,correct,correct,correct,yes
+N19,en,with database,correct,correct,correct,correct,yes
+N20,en,with database,correct,correct,correct,correct,yes
+N21,en,with database,unclear,unclear,unclear,unclear,yes
+N22,en,with database,unclear,unclear,mixing error,mixing error,no
+N23,en,with database,correct,correct,correct,correct,yes
+N24,en,with database,correct,correct,correct,correct,yes
+N25,en,with database,correct,correct,correct,correct,yes
+N26,en,with database,unclear,mixing error,other error,other error,yes
+N27,en,with database,correct,correct,correct,correct,yes
+N28,en,with database,correct,correct,correct,correct,yes
+N29,en,with database,correct,correct,correct,correct,yes
+N30,en,with database,correct,correct,correct,correct,yes
+N31,en,with database,correct,correct,correct,correct,yes
+N32,en,with database,mixing error,correct,mixing error,mixing error,yes
+N33,en,with database,correct,correct,correct,correct,yes
+N34,en,with database,unclear,mixing error,mixing error,correct,no
+N35,en,with database,correct,correct,correct,correct,yes
+N36,en,with database,correct,correct,correct,correct,yes
+N37,en,with database,correct,correct,correct,correct,yes
+N38,en,with database,correct,correct,correct,correct,yes
+N39,en,with database,correct,correct,correct,correct,yes
+N40,en,with database,correct,correct,correct,correct,yes
