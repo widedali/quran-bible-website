@@ -51,14 +51,3 @@ The first start also downloads the reranker `BAAI/bge-reranker-v2-m3` from Huggi
 | `build_database.py`, `add_commentaries.py` | build the database (one time) |
 | `answers_final_marked.csv` | the final test, for the page *Our system / Qwen* |
 
-## The texts
-
-The texts are **not** in this repository. The program downloads them from their sources, and the page
-*Sources* of the website shows each address. Some texts have copyright, for example the Arabic Bible
-(Smith and Van Dyke) at getBible. Check the terms of each source before you share a database.
-
-The answers of the model can be wrong. This is a research tool, not a religious authority.
-
-## Note
-
-The code was written with the help of an AI assistant (Claude).
